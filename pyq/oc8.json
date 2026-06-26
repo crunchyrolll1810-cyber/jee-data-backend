@@ -1,0 +1,702 @@
+[
+  {
+    "id": "lsaofgdj",
+    "chapterId": "oc8",
+    "subject": "chemistry",
+    "paperTitle": "JEE Main 2024 (Online) 1st February Evening Shift",
+    "examYear": "JEE Main 2024 (Online) 1st February Evening Shift",
+    "questionText": "Match List - I with List - II. List I (Compound) List II (Use) (A) Carbon tetrachloride (I) Paint remover (B) Methylene chloride (II) Refrigerators and air conditioners (C) DDT (III) Fire extinguisher (D) Freons (IV) Non Biodegradable insecticide Choose the correct answer from the options given below :",
+    "questionImageUrl": null,
+    "options": [
+      "(A)-(II), (B)-(III), (C)-(I), (D)-(IV)",
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(II), (C)-(III), (D)-(IV)",
+      "(A)-(IV), (B)-(III), (C)-(II), (D)-(I)"
+    ],
+    "optionImageUrls": null,
+    "correctOptionIndex": 1,
+    "correctNumericAnswer": null,
+    "explanationText": "Each of the compounds listed in List I has distinct uses. Let's match them correctly with the uses mentioned in List II: Carbon tetrachloride (A) was historically used as a cleaning agent, among other things, but due to its toxicity and role in ozone depletion, it is no longer widely used for this purpose; hence it does not match with any of the uses. However, it was previously used in fire extinguishers, so one might think of it in association with (III). Methylene chloride (B) , also known as dichloromethane, is commonly used as a solvent and paint remover, so it matches with (I). DDT (C) is a well-known, though now largely banned, insecticide due to its persistence and bioaccumulation, making it not biodegradable. It matches with (IV). Freons (D) is a trade name for a group of halogenated compounds used primarily as refrigerants, so it matches with (II). Considering these associations, we can match the compounds with their correct uses: (A) Carbon tetrachloride - (III) Fire extinguisher (B) Methylene chloride - (I) Paint remover (C) DDT - (IV) Non-biodegradable insecticide (D) Freons - (II) Refrigerators and air conditioners So, the correct match according to the given options will be: Option B: (A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+    "explanationImageUrl": null
+  },
+  {
+    "id": "lvc58edm",
+    "chapterId": "oc8",
+    "subject": "chemistry",
+    "paperTitle": "JEE Main 2024 (Online) 6th April Morning Shift",
+    "examYear": "JEE Main 2024 (Online) 6th April Morning Shift",
+    "questionText": "Match List I with List II LIST I (Compound) LIST II (Uses) A. Idoform I. Fire extinguisher B. Carbon tetrachloride II. Insecticide C. CFC III. Antiseptic D. DDT IV. Refrigerants Choose the correct answer from the options given below:",
+    "questionImageUrl": null,
+    "options": [
+      "A-II, B-IV, C-I, D-III",
+      "A-III, B-I, C-IV, D-II",
+      "A-III, B-II, C-IV, D-I",
+      "A-I, B-II, C-III, D-IV"
+    ],
+    "optionImageUrls": null,
+    "correctOptionIndex": 1,
+    "correctNumericAnswer": null,
+    "explanationText": "The matching for each compound with its respective use is based on their known applications: Iodoform is a compound known for its application as an antiseptic . It has been used historically in medical applications for the treatment of wounds due to its antimicrobial properties. Hence, Iodoform matches with III. Antiseptic . Carbon Tetrachloride was widely used as a fire extinguishing agent due to its property of being a non-flammable liquid that can suffocate fires. However, its use has been significantly reduced in most countries because of its adverse health and environmental impacts. Carbon Tetrachloride matches with I. Fire extinguisher . CFCs (Chlorofluorocarbons) have been used as refrigerants in air conditioning and refrigeration systems. Their capacity to absorb heat makes them suitable for this purpose. Unfortunately, their harmful effects on the ozone layer have led to their phase-out under global agreements like the Montreal Protocol. Therefore, CFC matches with IV. Refrigerants . DDT (Dichlorodiphenyltrichloroethane) is known for its use as an insecticide . It was widely used to control mosquito populations and other agricultural pests. However, due to environmental and health concerns, its use has been banned or severely restricted in many countries. DDT matches with II. Insecticide . Thus, the correct option is Option B : A-III, B-I, C-IV, D-II.",
+    "explanationImageUrl": null
+  },
+  {
+    "id": "C3RKGJ2L0noPtzFd66Pjd",
+    "chapterId": "oc8",
+    "subject": "chemistry",
+    "paperTitle": "JEE Main 2017 (Online) 8th April Morning Slot",
+    "examYear": "JEE Main 2017 (Online) 8th April Morning Slot",
+    "questionText": "A solution containing a group-IV cation gives a precipitate on passing H 2 S. A solution of this precipitate in dil.HCl produces a white precipitate with NaOH solution and bluish-white precipitate with basic potassium ferrocyanide. The cation is :",
+    "questionImageUrl": null,
+    "options": [
+      "Co 2+",
+      "Ni 2+",
+      "Mn 2+",
+      "Zn 2+"
+    ],
+    "optionImageUrls": null,
+    "correctOptionIndex": 3,
+    "correctNumericAnswer": null,
+    "explanationText": "Solution containing Zn 2+ ions forms white precipitate on reaction with H 2 S gas.",
+    "explanationImageUrl": "https://app-content.cdn.examgoal.net/fly/@width/image/1l3zxlles/4a58ef58-6e7f-4c0b-86cd-f80449522d60/189e0640-e40d-11ec-9cee-2ba40f085bf5/file-1l3zxllet.png?format=png"
+  },
+  {
+    "id": "Mj4iu7R0msrjkrddr57k9k2k5dyy2ep",
+    "chapterId": "oc8",
+    "subject": "chemistry",
+    "paperTitle": "JEE Main 2020 (Online) 7th January Morning Slot",
+    "examYear": "JEE Main 2020 (Online) 7th January Morning Slot",
+    "questionText": "A solution of m-chloronailimne, m-chlorophenol and m-chlorobenzoic acid in ethyal acetate was extracted initially with a saturated solution of NaHCO 3 to give fraction A. The left over organic phase\nwas extracted with dilute NaoH solution tio give fraction B. The final organiic layer was labelled as\nfraction C. Fractions A,B and C, contain respectively :",
+    "questionImageUrl": null,
+    "options": [
+      "m-chlorobenzoic acid, m-chloroaniline and m-chlorophenol.",
+      "m-chlorobenzoic acid, m-chlorophenol and m-chloroaniline.",
+      "m-chlorophenol, m-chlorobenzoic acid and m-chloronailine.",
+      "m-chloroaniline m-chlorobenzoic acid and m-chlorophenol."
+    ],
+    "optionImageUrls": null,
+    "correctOptionIndex": 1,
+    "correctNumericAnswer": null,
+    "explanationText": "m-chlorobenzoic acid dissolves in aq NaHCO 3 while m-chlorophenol dissolves in aq NaOH.",
+    "explanationImageUrl": null
+  },
+  {
+    "id": "Vs7hwvcmskHCHu42F9jgy2xukg4m6vst",
+    "chapterId": "oc8",
+    "subject": "chemistry",
+    "paperTitle": "JEE Main 2020 (Online) 6th September Evening Slot",
+    "examYear": "JEE Main 2020 (Online) 6th September Evening Slot",
+    "questionText": "Match the following : Test/Method Reagent (i) Lucas Test (a) C 6 H 5 SO 2 Cl/\naq. KOH (ii) Dumas method (b) HNO 3 /\nAgNO 3 (iii) Kjeldahl’s method (c) CuO/CO 2 (iv) Hinsberg test (d) Conc. HCl\nand ZnCl 2 (e) H 2 SO 4",
+    "questionImageUrl": null,
+    "options": [
+      "(i)-(b), (ii)-(d), (iii)-(e), (iv)-(a)",
+      "(i)-(d), (ii)-(c), (iii)-(e), (iv)-(a)",
+      "(i)-(b), (ii)-(a), (iii)-(c), (iv)-(d)",
+      "(i)-(d), (ii)-(c), (iii)-(b), (iv)-(e)"
+    ],
+    "optionImageUrls": null,
+    "correctOptionIndex": 1,
+    "correctNumericAnswer": null,
+    "explanationText": "Lucas reagent – Conc. HCl/ZnCl 2 Dumas method – CuO/CO 2 Kjeldahl’s method – H 2 SO 4 Hinsberg test – C 6 H 5 SO 2 Cl/aq. KOH",
+    "explanationImageUrl": null
+  },
+  {
+    "id": "J5V2MxZKBw3M7JtYg81kltbjh7x",
+    "chapterId": "oc8",
+    "subject": "chemistry",
+    "paperTitle": "JEE Main 2021 (Online) 25th February Evening Shift",
+    "examYear": "JEE Main 2021 (Online) 25th February Evening Shift",
+    "questionText": "Given below are two statements : Statement I : The identification of Ni 2+ is carried out by dimethyl glyoxime in the presence of NH 4 OH. Statement II : The dimethyl glyoxime is a bidentate neutral ligand. In the light of the above statements, choose the correct answer from the options given below :",
+    "questionImageUrl": null,
+    "options": [
+      "Statement I is false but Statement II is true.",
+      "Statement I is true but Statement II is false.",
+      "Both Statement I and Statement II are false.",
+      "Both Statement I and Statement II are true."
+    ],
+    "optionImageUrls": null,
+    "correctOptionIndex": 3,
+    "correctNumericAnswer": null,
+    "explanationText": "Statement I is true. Dimethyl glyoxime (DMG) is a chelating reagent commonly used for the identification of Ni 2+ ions in aqueous solution. In the presence of ammonium hydroxide (NH 4 OH), Ni 2+ reacts with dimethyl glyoxime to form a deep red-colored complex, which can be used to confirm the presence of Ni 2+ ions. Statement II is also true. Dimethyl glyoxime is a neutral bidentate ligand, which means it has two donor atoms that can coordinate with a metal ion, and its overall charge is neutral.",
+    "explanationImageUrl": "https://app-content.cdn.examgoal.net/fly/@width/image/1l3pepyf8/303589cb-2e0e-479b-8a91-9871db081a32/6df4fd30-de43-11ec-a44f-e3762c775e6c/file-1l3pepyf9.png?format=png"
+  },
+  {
+    "id": "1krrj1xj7",
+    "chapterId": "oc8",
+    "subject": "chemistry",
+    "paperTitle": "JEE Main 2021 (Online) 20th July Evening Shift",
+    "examYear": "JEE Main 2021 (Online) 20th July Evening Shift",
+    "questionText": "Cu 2+ salt reacts with potassium iodide to give",
+    "questionImageUrl": null,
+    "options": [
+      "Cu 2 I 2",
+      "Cu 2 I 3",
+      "Cul",
+      "Cu(I 3 ) 2"
+    ],
+    "optionImageUrls": null,
+    "correctOptionIndex": 2,
+    "correctNumericAnswer": null,
+    "explanationText": "When a copper(II) salt (containing Cu²⁺) is treated with potassium iodide (KI), the cupric ions (Cu²⁺) are reduced to copper(I) (Cu⁺), and iodine (I₂) is released. The solid product formed in the reaction is copper(I) iodide , CuI . The simplified reaction is: $ \\text{2 Cu}^{2+} + 4 \\text{I}^{-} \\;\\longrightarrow\\; 2 \\,\\text{CuI} \\!\\downarrow + \\text{I}_{2} $ So, the correct answer is: Option C: CuI .",
+    "explanationImageUrl": null
+  },
+  {
+    "id": "1ks1hv0hx",
+    "chapterId": "oc8",
+    "subject": "chemistry",
+    "paperTitle": "JEE Main 2021 (Online) 27th July Evening Shift",
+    "examYear": "JEE Main 2021 (Online) 27th July Evening Shift",
+    "questionText": "To an aqueous solution containing ions such as Al 3+ , Zn 2+ , Ca 2+ , Fe 3+ , Ni 2+ , Ba 2+ and Cu 2+ was added conc. HCl, followed by H 2 S. The total number of cations precipitated during this reaction is/are :",
+    "questionImageUrl": null,
+    "options": [
+      "1",
+      "3",
+      "4",
+      "2"
+    ],
+    "optionImageUrls": null,
+    "correctOptionIndex": 0,
+    "correctNumericAnswer": null,
+    "explanationText": "Al 3+ and Fe 3+ sulphides hydrolyse in water. Ni 2+ and Zn 2+ require basic medium with H 2 S to form ppt Ca 2+ and Ba 2+ sulphides are soluble hence, we will receive only CuS ppt.",
+    "explanationImageUrl": null
+  },
+  {
+    "id": "1l54yynco",
+    "chapterId": "oc8",
+    "subject": "chemistry",
+    "paperTitle": "JEE Main 2022 (Online) 29th June Evening Shift",
+    "examYear": "JEE Main 2022 (Online) 29th June Evening Shift",
+    "questionText": "A white precipitate was formed when BaCl 2 was added to water extract of an inorganic salt. Further, a gas 'X' with characteristic odour was released when the formed white precipitate was dissolved in dilute HCl. The anion present in the inorganic salt is",
+    "questionImageUrl": null,
+    "options": [
+      "I $$-$$",
+      "SO 3 2$$-$$",
+      "S 2$$-$$",
+      "NO 2 $$-$$"
+    ],
+    "optionImageUrls": null,
+    "correctOptionIndex": 1,
+    "correctNumericAnswer": null,
+    "explanationText": "Anion is $\\mathrm{SO}_{3}^{-2}$ $$\n\\mathrm{BaSO}_{3} \\stackrel{\\text { dil } \\mathrm{HCl}}{\\longrightarrow} \\underset{x(\\text { gas })}{\\mathrm{SO}_{2} \\uparrow}\n$$ Gas is released with smell of burning sulphur.",
+    "explanationImageUrl": null
+  },
+  {
+    "id": "1l59r7vgr",
+    "chapterId": "oc8",
+    "subject": "chemistry",
+    "paperTitle": "JEE Main 2022 (Online) 25th June Evening Shift",
+    "examYear": "JEE Main 2022 (Online) 25th June Evening Shift",
+    "questionText": "During halogen test, sodium fusion extract is boiled with concentrated HNO 3 to",
+    "questionImageUrl": null,
+    "options": [
+      "remove unreacted sodium",
+      "decompose cyanide or sulphide of sodium",
+      "extract halogen from organic compound",
+      "maintain the pH of extract."
+    ],
+    "optionImageUrls": null,
+    "correctOptionIndex": 1,
+    "correctNumericAnswer": null,
+    "explanationText": "During test for halogen, if nitrogen or sulphur is also\npresent in the compound, then sodium fusion\nextract is first boiled with concentrated nitric acid to\ndecompose cyanide or sulphide of sodium formed\nduring Lassaigne's test.",
+    "explanationImageUrl": null
+  },
+  {
+    "id": "1l5bdobmi",
+    "chapterId": "oc8",
+    "subject": "chemistry",
+    "paperTitle": "JEE Main 2022 (Online) 24th June Evening Shift",
+    "examYear": "JEE Main 2022 (Online) 24th June Evening Shift",
+    "questionText": "In the flame test of a mixture of salts, a green flame with blue centre was observed. Which one of the following cations may be present?",
+    "questionImageUrl": null,
+    "options": [
+      "Cu 2+",
+      "Sr 2+",
+      "Ba 2+",
+      "Ca 2+"
+    ],
+    "optionImageUrls": null,
+    "correctOptionIndex": 0,
+    "correctNumericAnswer": null,
+    "explanationText": "Cupric salts give green flame with blue centre. The colour of other salts are $\\begin{array}{ll}\\mathrm{Sr}^{2+} & \\text { Crimson red } \\\\ \\mathrm{Ca}^{2+} & \\text { Brick red } \\\\ \\mathrm{Ba}^{2+} & \\text { Green }\\end{array}$",
+    "explanationImageUrl": null
+  },
+  {
+    "id": "1l5c6zbel",
+    "chapterId": "oc8",
+    "subject": "chemistry",
+    "paperTitle": "JEE Main 2022 (Online) 24th June Morning Shift",
+    "examYear": "JEE Main 2022 (Online) 24th June Morning Shift",
+    "questionText": "During the qualitative analysis of salt with cation y 2+ , addition of a reagent (X) to alkaline solution of the salt gives a bright red precipitate. The reagent (X) and the cation (y 2+ ) present respectively are :",
+    "questionImageUrl": null,
+    "options": [
+      "Dimethylglyoxime and Ni 2+",
+      "Dimethylglyoxime and Co 2+",
+      "Nessler's reagent and Hg 2+",
+      "Nessler's reagent and Ni 2+"
+    ],
+    "optionImageUrls": null,
+    "correctOptionIndex": 0,
+    "correctNumericAnswer": null,
+    "explanationText": "On addition of dimethylglyoxime to alkaline solution of $\\mathrm{Ni}^{+2}$, a bright red ppt. is obtained. $\\mathrm{Ni}^{+2}+2 \\mathrm{dmg} \\rightarrow\\left[\\mathrm{Ni}(\\mathrm{dmg})_{2}\\right]^{+2}$ (Bright red ppt)",
+    "explanationImageUrl": null
+  },
+  {
+    "id": "1ldr3f16z",
+    "chapterId": "oc8",
+    "subject": "chemistry",
+    "paperTitle": "JEE Main 2023 (Online) 30th January Morning Shift",
+    "examYear": "JEE Main 2023 (Online) 30th January Morning Shift",
+    "questionText": "In the wet tests for identification of various cations by precipitation, which transition element cation doesn't belong to group IV in qualitative inorganic analysis?",
+    "questionImageUrl": null,
+    "options": [
+      "Co 2+",
+      "Ni 2+",
+      "Zn 2+",
+      "Fe 3+"
+    ],
+    "optionImageUrls": null,
+    "correctOptionIndex": 3,
+    "correctNumericAnswer": null,
+    "explanationText": "In qualitative inorganic analysis, cations are divided into different groups based on their precipitation reactions. Group IV cations typically include those that form sulfides or hydroxides that are insoluble in water and dilute acids, but soluble in excess ammonia or sodium hydroxide. Co$^{2+}$ (Cobalt) Ni$^{2+}$ (Nickel) Zn$^{2+}$ (Zinc) These cations are generally placed in Group IV because they form precipitates with specific reagents used in the separation process. Fe$^{3+}$ (Iron), on the other hand, is not typically included in Group IV. It belongs to Group III because it forms insoluble hydroxides that precipitate in the presence of ammonia. Thus, the transition element cation that doesn't belong to Group IV is: Option D Fe$^{3+}$",
+    "explanationImageUrl": null
+  },
+  {
+    "id": "1ldukk58a",
+    "chapterId": "oc8",
+    "subject": "chemistry",
+    "paperTitle": "JEE Main 2023 (Online) 25th January Morning Shift",
+    "examYear": "JEE Main 2023 (Online) 25th January Morning Shift",
+    "questionText": "Match List I with List II List I Elements List II Colour imparted to the flame A. K I. Brick Red B. Ca II. Violet C. Sr III. Apple Green D. Ba IV. Crimson Red Choose the correct answer from the options given below :",
+    "questionImageUrl": null,
+    "options": [
+      "A-II, B-IV, C-I, D-III",
+      "A-II, B-I, C-IV, D-III",
+      "A-II, B-I, C-III, D-IV",
+      "A-IV, B-III, C-II, D-I"
+    ],
+    "optionImageUrls": null,
+    "correctOptionIndex": 1,
+    "correctNumericAnswer": null,
+    "explanationText": "Element $\\begin{aligned}  &  \\text { Colour imparted to } \\\\ &  \\text { the flame }\\end{aligned}$ (A) $\\mathrm{K}$ Violet (B) $\\mathrm{Ca}$ Brick red (C) $\\mathrm{Sr}$ Crimson red (D) $\\mathrm{Ba}$ Apple green",
+    "explanationImageUrl": null
+  },
+  {
+    "id": "1ldul7hx4",
+    "chapterId": "oc8",
+    "subject": "chemistry",
+    "paperTitle": "JEE Main 2023 (Online) 25th January Morning Shift",
+    "examYear": "JEE Main 2023 (Online) 25th January Morning Shift",
+    "questionText": "Match the List-I with List-II : List-I Cations List-II Group reagents A. $$\\mathrm{Pb^{2+},Cu^{2+}}$$ i) $$\\mathrm{H_2S}$$ gas in presence of dilute HCl B. $$\\mathrm{Al^{3+},Fe^{3+}}$$ ii) $$\\mathrm{(NH_4)_2CO_3}$$ in presence of $$\\mathrm{NH_4OH}$$ C. $$\\mathrm{Co^{2+},Ni^{2+}}$$ iii) $$\\mathrm{NH_4OH}$$ in presence of $$\\mathrm{NH_4Cl}$$ D. $$\\mathrm{Ba^{2+},Ca^{2+}}$$ iv) H 2 S in presence of NH 4 OH Correct match is -",
+    "questionImageUrl": null,
+    "options": [
+      "A $$\\to$$ i, B $$\\to$$ iii, C $$\\to$$ iv, D $$\\to$$ ii",
+      "A $$\\to$$ i, B $$\\to$$ iii, C $$\\to$$ ii, D $$\\to$$ iv",
+      "A $$\\to$$ iii, B $$\\to$$ i, C $$\\to$$ iv, D $$\\to$$ ii",
+      "A $$\\to$$ iv, B $$\\to$$ ii, C $$\\to$$ iii, D $$\\to$$ i"
+    ],
+    "optionImageUrls": null,
+    "correctOptionIndex": 0,
+    "correctNumericAnswer": null,
+    "explanationText": "Cations Group No. Group reagent $\\mathrm{Pb}^{+2}, \\mathrm{Cu}^{+2}$ II $\\mathrm{H}_2 \\mathrm{S}(\\mathrm{g}) \\text { in presence of } \\text { dil HCl }$ $\\mathrm{Al}^{+3}, \\mathrm{Fe}^{+3}$ III $\\begin{aligned}  &  \\mathrm{NH}_4 \\mathrm{OH} \\text { in presence of } \\\\ &  \\mathrm{NH}_4 \\mathrm{Cl}\\end{aligned}$ $\\mathrm{CO}^{+2}, \\mathrm{Ni}^{+2}$ $\\mathrm{IV}$ $\\begin{aligned}  &  \\mathrm{H}_2 \\mathrm{~S} \\text { in presence of } \\\\ &  \\mathrm{NH}_4 \\mathrm{OH}\\end{aligned}$ $\\mathrm{Ba}^{+2}, \\mathrm{Ca}^{+2}$ $\\mathrm{~V}$ $\\begin{aligned}  &  \\left(\\mathrm{NH}_4\\right)_2 \\mathrm{CO}_3 \\text { in presence } \\\\ &  \\text { of } \\mathrm{NH}_4 \\mathrm{OH}\\end{aligned}$",
+    "explanationImageUrl": null
+  },
+  {
+    "id": "1lgp2d0he",
+    "chapterId": "oc8",
+    "subject": "chemistry",
+    "paperTitle": "JEE Main 2023 (Online) 13th April Evening Shift",
+    "examYear": "JEE Main 2023 (Online) 13th April Evening Shift",
+    "questionText": "In the wet tests for detection of various cations by precipitation, $$\\mathrm{Ba}^{2+}$$ cations are detected by obtaining precipitate of",
+    "questionImageUrl": null,
+    "options": [
+      "$$\\mathrm{BaSO}_{4}$$",
+      "$$\\mathrm{Ba}(\\mathrm{OAc})_{2}$$",
+      "$$\\mathrm{BaCO}_{3}$$",
+      "$$\\mathrm{Ba}(\\mathrm{ox})$$ : Barium oxalate"
+    ],
+    "optionImageUrls": null,
+    "correctOptionIndex": 2,
+    "correctNumericAnswer": null,
+    "explanationText": "In the wet test for detection of Group 5 cations, including Ba²⁺, Ca²⁺, and Sr²⁺, ammonium carbonate ((NH₄)₂CO₃) is used as a group reagent. The reaction with barium ions (Ba²⁺) can be written as : $$\\mathrm{Ba}^{2+} + \\left(\\mathrm{NH}_4\\right)_2\\mathrm{CO}_3 \\rightarrow \\underset{\\text{(white precipitate)}}{\\mathrm{BaCO}_3 \\downarrow} + 2\\mathrm{NH}_4^+$$ Upon adding ammonium carbonate to the solution containing Ba²⁺ ions, a white precipitate of barium carbonate (BaCO₃) is formed, which can be used to identify the presence of barium ions in the sample.",
+    "explanationImageUrl": null
+  },
+  {
+    "id": "1lguzm6th",
+    "chapterId": "oc8",
+    "subject": "chemistry",
+    "paperTitle": "JEE Main 2023 (Online) 11th April Morning Shift",
+    "examYear": "JEE Main 2023 (Online) 11th April Morning Shift",
+    "questionText": "When a solution of mixture having two inorganic salts was treated with freshly prepared ferrous sulphate in acidic medium, a dark brown ring was formed whereas on treatment with neutral $$\\mathrm{FeCl}_{3}$$, it gave deep red colour which disppeared on boiling and a brown red ppt was formed. The mixture contains :",
+    "questionImageUrl": null,
+    "options": [
+      "SO$$_3^{2-}$$ & C$$_2$$O$$_4^{2-}$$",
+      "$$\\mathrm{CH}_{3} \\mathrm{COO}^{-} \\& ~\\mathrm{NO}_{3}^{-}$$",
+      "$$\\mathrm{C}_{2} \\mathrm{O}_{4}{ }^{2-} \\& ~\\mathrm{NO}_{3}^{-}$$",
+      "$$\\mathrm{SO}_{3}^{2-} \\& ~\\mathrm{CH}_{3} \\mathrm{COO}^{-}$$"
+    ],
+    "optionImageUrls": null,
+    "correctOptionIndex": 1,
+    "correctNumericAnswer": null,
+    "explanationText": "The mixture of salts gives a dark brown ring when treated with ferrous sulphate in acidic medium. This is a characteristic reaction of nitrate ions (NO$_3^-$). The brown ring is due to the formation of a complex between NO and Fe$^{2+}$. Additionally, the mixture gives a deep red color when treated with neutral ferric chloride (FeCl$_3$), which then disappears upon boiling to form a red-brown precipitate. This is a classic reaction of acetate ions (CH$_3$COO$^-$) with Fe$^{3+}$. Initially, the acetate ions form a complex with ferric ions, leading to the deep red color. Upon boiling, hydroxide ions displace some acetate ions in the complex, resulting in the red-brown precipitate. Therefore, the mixture contains acetate (CH$_3$COO$^-$) and nitrate (NO$_3^-$) ions.",
+    "explanationImageUrl": null
+  },
+  {
+    "id": "1lh31sl33",
+    "chapterId": "oc8",
+    "subject": "chemistry",
+    "paperTitle": "JEE Main 2023 (Online) 6th April Evening Shift",
+    "examYear": "JEE Main 2023 (Online) 6th April Evening Shift",
+    "questionText": "Formation of which complex, among the following, is not a confirmatory test of $$\\mathrm{Pb}^{2+}$$ ions :",
+    "questionImageUrl": null,
+    "options": [
+      "lead chromate",
+      "lead iodide",
+      "lead sulphate",
+      "lead nitrate"
+    ],
+    "optionImageUrls": null,
+    "correctOptionIndex": 3,
+    "correctNumericAnswer": null,
+    "explanationText": "A confirmatory test for $Pb^{2+}$ ions involves the formation of a specific compound that indicates the presence of lead ions in a solution. Let's go through the options: Option A: Lead chromate ($\\mathrm{PbCrO}_4$) forms a yellow precipitate, which is a confirmatory test for $Pb^{2+}$ ions. Option B: Lead iodide ($\\mathrm{PbI}_2$) forms a yellow precipitate, which is a confirmatory test for $Pb^{2+}$ ions. Option C: Lead sulfate ($\\mathrm{PbSO}_4$) forms a white precipitate, which is a confirmatory test for $Pb^{2+}$ ions. Option D: Lead nitrate ($\\mathrm{Pb(NO_3)_2}$) is soluble in water and does not form a precipitate under normal conditions. Thus, its formation is not used as a confirmatory test for $Pb^{2+}$ ions. So, the correct answer is Option D: lead nitrate.",
+    "explanationImageUrl": null
+  },
+  {
+    "id": "jaoe38c1lsfjwynb",
+    "chapterId": "oc8",
+    "subject": "chemistry",
+    "paperTitle": "JEE Main 2024 (Online) 29th January Morning Shift",
+    "examYear": "JEE Main 2024 (Online) 29th January Morning Shift",
+    "questionText": "Appearance of blood red colour, on treatment of the sodium fusion extract of an organic compound with $$\\mathrm{FeSO}_4$$ in presence of concentrated $$\\mathrm{H}_2 \\mathrm{SO}_4$$ indicates the presence of element/s",
+    "questionImageUrl": null,
+    "options": [
+      "Br",
+      "S",
+      "N and S",
+      "N"
+    ],
+    "optionImageUrls": null,
+    "correctOptionIndex": 2,
+    "correctNumericAnswer": null,
+    "explanationText": "$$\\begin{aligned}\n& \\mathrm{Fe}^{2+} \\xrightarrow[\\text { Conc. } \\mathrm{H}_2 \\mathrm{SO}_4]{\\mathrm{H}^{+}} \\mathrm{Fe}^{+3} \\\\\n& \\mathrm{Fe}^{+3} \\xrightarrow{- \\text { SCN }} \\mathrm{Fe}(\\mathrm{SCN})_3 \\text { (blood red colour) }\n\\end{aligned}$$ Appearance of blood red colour indicates presence of both nitrogen and sulphur.",
+    "explanationImageUrl": null
+  },
+  {
+    "id": "lv0vycfc",
+    "chapterId": "oc8",
+    "subject": "chemistry",
+    "paperTitle": "JEE Main 2024 (Online) 4th April Morning Shift",
+    "examYear": "JEE Main 2024 (Online) 4th April Morning Shift",
+    "questionText": "In the precipitation of the iron group (III) in qualitative analysis, ammonium chloride is added before adding ammonium hydroxide to :",
+    "questionImageUrl": null,
+    "options": [
+      "decrease concentration of $${ }^{-} \\mathrm{OH}$$ ions",
+      "increase concentration of $$\\mathrm{Cl}^{-}$$ ions",
+      "prevent interference by phosphate ions",
+      "increase concentration of $$\\mathrm{NH}_4{ }^{+}$$ ions"
+    ],
+    "optionImageUrls": null,
+    "correctOptionIndex": 0,
+    "correctNumericAnswer": null,
+    "explanationText": "In qualitative analysis, the precipitation of the iron group (III) requires careful control of conditions to ensure selective precipitation of the desired ions. Ammonium chloride is added before ammonium hydroxide to achieve this control effectively. Let's analyze the options to understand why ammonium chloride is used: Option A: decrease concentration of $$\\mathrm{OH}^{-}$$ ions This option is correct. Adding ammonium chloride ($$\\mathrm{NH}_4\\mathrm{Cl}$$) introduces a common ion effect, where the concentration of $$\\mathrm{OH}^{-}$$ ions is reduced due to the formation of $$\\mathrm{NH}_4\\mathrm{OH}$$. This reaction can be represented as: $$\\mathrm{NH}_4^+ + \\mathrm{OH}^- \\leftrightarrow \\mathrm{NH}_4\\mathrm{OH}$$ By reducing the concentration of $$\\mathrm{OH}^{-}$$ ions, it prevents the premature precipitation of hydroxides of metals that might otherwise not selectively precipitate in the desired group. Option B: increase concentration of $$\\mathrm{Cl}^{-}$$ ions While it is true that ammonium chloride increases the concentration of $$\\mathrm{Cl}^{-}$$ ions, this is not the primary reason for its addition in this context. The focus is more on regulating $$\\mathrm{OH}^{-}$$ ion concentration. Option C: prevent interference by phosphate ions This is not relevant in the context of adding ammonium chloride, as the main idea behind adding ammonium chloride is to control the $$\\mathrm{OH}^{-}$$ ion concentration rather than dealing directly with phosphate ions. Option D: increase concentration of $$\\mathrm{NH}_4^+$$ ions While ammonium chloride does increase the concentration of $$\\mathrm{NH}_4^+$$ ions, which in turn helps in maintaining the $$\\mathrm{OH}^{-}$$ concentration at a lower level, this is again a secondary consideration to the primary goal of controlling the $$\\mathrm{OH}^{-}$$ ion concentration to ensure selective precipitation. Therefore, the correct answer is: Option A: decrease concentration of $$\\mathrm{OH}^{-}$$ ions",
+    "explanationImageUrl": null
+  },
+  {
+    "id": "lv5gt1uq",
+    "chapterId": "oc8",
+    "subject": "chemistry",
+    "paperTitle": "JEE Main 2024 (Online) 8th April Morning Shift",
+    "examYear": "JEE Main 2024 (Online) 8th April Morning Shift",
+    "questionText": "Match List I with List II LIST I (Name of the test) LIST II (Reaction sequence involved) [M is metal] A. Borax bead test I. $$\\mathrm{MCO}_3 \\rightarrow \\mathrm{MO} \\xrightarrow[+\\Delta]{\\mathrm{Co}\\left(\\mathrm{NO}_3\\right)_2} \\mathrm{CoO} \\cdot \\mathrm{MO}$$ B. Charcoal cavity test II. $$\\mathrm{MCO}_3 \\rightarrow \\mathrm{MCl}_2 \\rightarrow \\mathrm{M}^{2+}$$ C. Cobalt nitrate test III. $$\\mathrm{MSO}_4 \\xrightarrow[\\Delta]{\\mathrm{Na}_2 \\mathrm{~B}_4 \\mathrm{O}_7} \\mathrm{M}\\left(\\mathrm{BO}_2\\right)_2 \\rightarrow \\mathrm{MBO}_2 \\rightarrow \\mathrm{M}$$ D. Flame test IV. $$\\mathrm{MSO}_4 \\xrightarrow[\\Delta]{\\mathrm{Na}_2 \\mathrm{CO}_3} \\mathrm{MCO}_3 \\rightarrow \\mathrm{MO} \\rightarrow \\mathrm{M}$$ Choose the correct answer from the options given below:",
+    "questionImageUrl": null,
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-III, B-IV, C-I, D-II",
+      "A-III, B-II, C-IV, D-I",
+      "A-III, B-I, C-II, D-IV"
+    ],
+    "optionImageUrls": null,
+    "correctOptionIndex": 1,
+    "correctNumericAnswer": null,
+    "explanationText": "(A) Borax bead test $$\\mathrm{MSO}_4 \\xrightarrow[\\Delta]{\\mathrm{Na}_2 \\mathrm{~B}_4 \\mathrm{O}_7} \\mathrm{M}\\left(\\mathrm{BO}_2\\right)_2 \\rightarrow \\mathrm{MBO}_2 \\rightarrow \\mathrm{M}$$ (B) Charcoal cavity test $$\\mathrm{MSO}_4 \\xrightarrow[\\Delta]{\\mathrm{Na}_2 \\mathrm{CO}_3} \\mathrm{MCO}_3 \\rightarrow \\mathrm{MO} \\rightarrow \\mathrm{M}$$ (C) Cobalt nitrate test $$\\mathrm{MCO}_3 \\rightarrow \\mathrm{MO} \\xrightarrow[+\\Delta]{\\mathrm{CO}\\left(\\mathrm{NO}_3\\right)_2} \\mathrm{CoO} \\cdot \\mathrm{MO}$$ (D) Flame test $$\\mathrm{MCO}_3 \\rightarrow \\mathrm{MCl}_2 \\rightarrow \\mathrm{M}^{2+}$$ So, $$\\mathrm{A} \\rightarrow$$ (III), $$\\mathrm{B} \\rightarrow$$ (IV), $$\\mathrm{C} \\rightarrow$$ (I), $$\\mathrm{D} \\rightarrow$$ (II).",
+    "explanationImageUrl": null
+  },
+  {
+    "id": "lvb29j92",
+    "chapterId": "oc8",
+    "subject": "chemistry",
+    "paperTitle": "JEE Main 2024 (Online) 6th April Evening Shift",
+    "examYear": "JEE Main 2024 (Online) 6th April Evening Shift",
+    "questionText": "During the detection of acidic radical present in a salt, a student gets a pale yellow precipitate soluble with difficulty in $$\\mathrm{NH}_4 \\mathrm{OH}$$ solution when sodium carbonate extract was first acidified with dil. $$\\mathrm{HNO}_3$$ and then $$\\mathrm{AgNO}_3$$ solution was added. This indicates presence of :",
+    "questionImageUrl": null,
+    "options": [
+      "$$\\mathrm{I}^{-}$$",
+      "$$\\mathrm{CO}_3{ }^{2-}$$",
+      "$$\\mathrm{Cl}^{-}$$",
+      "$$\\mathrm{Br}^{-}$$"
+    ],
+    "optionImageUrls": null,
+    "correctOptionIndex": 3,
+    "correctNumericAnswer": null,
+    "explanationText": "The $$\\mathrm{Br}^{-}$$ ion present in the salt gives pale yellow ppt. of $$\\mathrm{AgBr}$$ with $$\\mathrm{AgNO}_3$$, insoluble in dil $$\\mathrm{HNO}_3$$ but partially soluble in aq. $$\\mathrm{NH}_4 \\mathrm{OH}$$. $$\\mathrm{Br}^{-}+\\mathrm{AgNO}_3 \\rightarrow \\underset{\\text { Pale yellow }}{\\mathrm{AgBr} \\downarrow}+\\mathrm{NO}_3^{-}$$ $$\\mathrm{AgBr}+2 \\mathrm{NH}_4 \\mathrm{OH} \\rightarrow \\underset{\\text { Partially soluble }}{\\left[\\mathrm{Ag}\\left(\\mathrm{NH}_3\\right)_2\\right] \\mathrm{Br}}+2 \\mathrm{H}_2 \\mathrm{O}$$",
+    "explanationImageUrl": null
+  },
+  {
+    "id": "lvc583co",
+    "chapterId": "oc8",
+    "subject": "chemistry",
+    "paperTitle": "JEE Main 2024 (Online) 6th April Morning Shift",
+    "examYear": "JEE Main 2024 (Online) 6th April Morning Shift",
+    "questionText": "Match List I with List II LIST I (Precipitating reagent and conditions) LIST II (Cation) A. $$ \\mathrm{NH}_4 \\mathrm{Cl}+\\mathrm{NH}_4 \\mathrm{OH} $$ I. $$\\mathrm{Mn^{2+}}$$ B. $$ \\mathrm{NH}_4 \\mathrm{OH}+\\mathrm{Na}_2 \\mathrm{CO}_3 $$ II. $$\\mathrm{Pb^{2+}}$$ C. $$ \\mathrm{NH}_4 \\mathrm{OH}+\\mathrm{NH}_4 \\mathrm{Cl}+\\mathrm{H}_2 \\mathrm{~S} \\text { gas } $$ III. $$\\mathrm{Al^{3+}}$$ D. dilute $$\\mathrm{HCl}$$ IV. $$\\mathrm{Sr^{2+}}$$ Choose the correct answer from the options given below:",
+    "questionImageUrl": null,
+    "options": [
+      "A-III, B-IV, C-I, D-II",
+      "A-III, B-IV, C-II, D-I",
+      "A-IV, B-III, C-II, D-I",
+      "A-IV, B-III, C-I, D-II"
+    ],
+    "optionImageUrls": null,
+    "correctOptionIndex": 0,
+    "correctNumericAnswer": null,
+    "explanationText": "$$\\begin{array}{lll}\n\\mathrm{A} & \\rightarrow \\mathrm{Al}^{3+}(\\mathrm{III}) \\\\\n\\mathrm{B} & \\rightarrow \\mathrm{Sr}^{2+}(\\mathrm{IV}) \\\\\n\\mathrm{C} & \\rightarrow \\mathrm{Mn}^{2+}(\\mathrm{I}) \\\\\n\\mathrm{D} & \\rightarrow \\mathrm{Pb}^{2+}(\\mathrm{II})\n\\end{array}$$",
+    "explanationImageUrl": null
+  },
+  {
+    "id": "m6rp65i4",
+    "chapterId": "oc8",
+    "subject": "chemistry",
+    "paperTitle": "JEE Main 2025 (Online) 22nd January Evening Shift",
+    "examYear": "JEE Main 2025 (Online) 22nd January Evening Shift",
+    "questionText": "Given below are two statements : Statement (I) : Nitrogen, sulphur, halogen and phosphorus present in an organic compound are detected by Lassaigne's Test. Statement (II) : The elements present in the compound are converted from covalent form into ionic form by fusing the compound with Magnesium in Lassaigne's test. In the light of the above statements, choose the correct answer from the options given below :",
+    "questionImageUrl": null,
+    "options": [
+      "Both Statement I and Statement II are false",
+      "Statement I is true but Statement II is false",
+      "Statement I is false but Statement II is true",
+      "Both Statement I and Statement II are true"
+    ],
+    "optionImageUrls": null,
+    "correctOptionIndex": 1,
+    "correctNumericAnswer": null,
+    "explanationText": "Let’s analyze each statement in the context of the classical (and standard) Lassaigne’s test: Statement (I) “Nitrogen, sulphur, halogen, and phosphorus present in an organic compound are detected by Lassaigne's Test.” This is true . The Lassaigne’s test is used to detect N, S, X (halogens) , and can also be adapted for P in organic compounds. Statement (II) “The elements present in the compound are converted from covalent form into ionic form by fusing the compound with Magnesium in Lassaigne's test.” This is false , because: In the classical Lassaigne’s test, one fuses the organic compound with sodium metal (Na) , not magnesium. The purpose is indeed to convert elements from their covalent forms (e.g., C–N, C–S, C–X bonds) into their ionic forms (e.g., NaCN, Na₂S, NaX, etc.). But the metal used is sodium , not magnesium. Hence, while the overall description of “converting covalent to ionic form” is correct, the statement incorrectly specifies “magnesium” instead of “sodium,” making it false as written. Conclusion Statement (I) is True . Statement (II) is False . Therefore, the correct choice is: (B) Statement I is true but Statement II is false.",
+    "explanationImageUrl": null
+  },
+  {
+    "id": "m6rm5b73",
+    "chapterId": "oc8",
+    "subject": "chemistry",
+    "paperTitle": "JEE Main 2025 (Online) 28th January Evening Shift",
+    "examYear": "JEE Main 2025 (Online) 28th January Evening Shift",
+    "questionText": "Identify the inorganic sulphides that are yellow in colour : (A) $(NH_4)_2S$ (B) $PbS$ (C) $CuS$ (D) $As_2S_3$ (E) $As_2S_5$ Choose the correct answer from the options given below :",
+    "questionImageUrl": null,
+    "options": [
+      "(D) and (E) only",
+      "(A) and (B) only",
+      "(A), (D) and (E) only",
+      "(A) and (C) only"
+    ],
+    "optionImageUrls": null,
+    "correctOptionIndex": 0,
+    "correctNumericAnswer": null,
+    "explanationText": "We want to identify which among the listed sulfides are yellow in color: $\\mathbf{(NH_4)_2S}$ Ammonium sulfide is typically encountered as an aqueous solution that can be colorless to slightly yellowish in solution form. It is not known as a distinct “yellow sulfide” compound in the same sense as solid colored sulfides like orpiment (see below). $\\mathbf{PbS}$ (lead(II) sulfide) $ \\text{PbS} $ (Galena) is well-known to be black or grayish‐black in color. $\\mathbf{CuS}$ (copper(II) sulfide) $ \\text{CuS} $ is black (covellite). $\\mathbf{As_2S_3}$ (arsenic(III) sulfide) $ \\text{As}_2\\text{S}_3 $ (orpiment) is characteristically yellow . $\\mathbf{As_2S_5}$ (arsenic(V) sulfide) $ \\text{As}_2\\text{S}_5 $ is also typically a yellow sulfide. Hence, among the options given, $\\mathbf{(D)}\\;As_2S_3$ and $\\mathbf{(E)}\\;As_2S_5$ are the two yellow inorganic sulfides. Correct Choice $ \\boxed{\\text{(D) and (E) only.}} $",
+    "explanationImageUrl": null
+  },
+  {
+    "id": "m6t9yk09",
+    "chapterId": "oc8",
+    "subject": "chemistry",
+    "paperTitle": "JEE Main 2025 (Online) 23rd January Evening Shift",
+    "examYear": "JEE Main 2025 (Online) 23rd January Evening Shift",
+    "questionText": "Identify A, B and C in the given below reaction sequence",
+    "questionImageUrl": "https://app-content.cdn.examgoal.net/fly/@width/image/jaoe38c1m6t2ego6/7bddf948-f551-43ac-99c1-271c1ef405cf/d32b6860-e462-11ef-9c7c-0b19d7feca81/file-jaoe38c1m6t2ego7.png?format=png",
+    "options": [
+      "$\\mathrm{PbCl}_2, \\mathrm{PbSO}_4, \\mathrm{PbCrO}_4$",
+      "$\\mathrm{PbS}, \\mathrm{PbSO}_4, \\mathrm{~Pb}\\left(\\mathrm{CH}_3 \\mathrm{COO}\\right)_2$",
+      "$\\mathrm{PbS}, \\mathrm{PbSO}_4, \\mathrm{PbCrO}_4$",
+      "$\\mathrm{PbCl}_2, \\mathrm{~Pb}\\left(\\mathrm{SO}_4\\right)_2, \\mathrm{PbCrO}_4$"
+    ],
+    "optionImageUrls": null,
+    "correctOptionIndex": 2,
+    "correctNumericAnswer": null,
+    "explanationText": "",
+    "explanationImageUrl": "https://app-content.cdn.examgoal.net/fly/@width/image/jaoe38c1m7fx167j/235621c1-d07a-4869-bec7-1a8feb06e6de/dadc13f0-f0f3-11ef-b2b3-ebf21cc94d34/file-jaoe38c1m7fx167k.png?format=png"
+  },
+  {
+    "id": "m6ulvpob",
+    "chapterId": "oc8",
+    "subject": "chemistry",
+    "paperTitle": "JEE Main 2025 (Online) 24th January Morning Shift",
+    "examYear": "JEE Main 2025 (Online) 24th January Morning Shift",
+    "questionText": "Among the following cations, the number of cations which will give characteristic precipitate in their identification tests with $\\mathrm{K}_4\\left[\\mathrm{Fe}(\\mathrm{CN})_6\\right]$ is ________. $$\\mathrm{Cu}^{2+}, \\mathrm{Fe}^{3+}, \\mathrm{Ba}^{2+}, \\mathrm{Ca}^{2+}, \\mathrm{NH}_4^{+}, \\mathrm{Mg}^{2+}, \\mathrm{Zn}^{2+}$$",
+    "questionImageUrl": null,
+    "options": [],
+    "optionImageUrls": null,
+    "correctOptionIndex": -1,
+    "correctNumericAnswer": "6",
+    "explanationText": "Only $\\mathrm{Cu}^{2+}, \\mathrm{Fe}^{3+}, \\mathrm{Ca}^{2+} \\& \\mathrm{Zn}^{2+}$ form precipitate with $\\mathrm{K}_4\\left[\\mathrm{Fe}(\\mathrm{CN})_6\\right]$",
+    "explanationImageUrl": null
+  },
+  {
+    "id": "m6v42tfk",
+    "chapterId": "oc8",
+    "subject": "chemistry",
+    "paperTitle": "JEE Main 2025 (Online) 24th January Evening Shift",
+    "examYear": "JEE Main 2025 (Online) 24th January Evening Shift",
+    "questionText": "$$\n\\begin{aligned}\n&\\text { Find the compound ' } \\mathrm{A} \\text { ' from the following reaction sequences. }\\\\\n&\\mathrm{A} \\xrightarrow{\\text { aqua-regia }} \\mathrm{B} \\xrightarrow[\\text { (2) } \\mathrm{AcOH}]{\\text { (1) } \\mathrm{KNO}_2 \\mid \\mathrm{NH}_4 \\mathrm{OH}} \\text { yellow ppt }\n\\end{aligned}\n$$",
+    "questionImageUrl": null,
+    "options": [
+      "NiS",
+      "MnS",
+      "ZnS",
+      "CoS"
+    ],
+    "optionImageUrls": null,
+    "correctOptionIndex": 3,
+    "correctNumericAnswer": null,
+    "explanationText": "$\\mathrm{CoS} \\xrightarrow{\\text { Aquaregia }} \\mathrm{CoCl}_2 \\xrightarrow[2 \\cdot \\mathrm{AcOH}]{\\mathrm{1.KNO}_2 / \\mathrm{NH}_4 \\mathrm{OH}} \\mathrm{K}_3\\left[\\mathrm{Co}\\left(\\mathrm{NO}_2\\right)_6\\right] \\downarrow \\text { yellow }$",
+    "explanationImageUrl": null
+  },
+  {
+    "id": "m9dunntt",
+    "chapterId": "oc8",
+    "subject": "chemistry",
+    "paperTitle": "JEE Main 2025 (Online) 2nd April Morning Shift",
+    "examYear": "JEE Main 2025 (Online) 2nd April Morning Shift",
+    "questionText": "Choose the correct tests with respective observations. (A) $\\mathrm{CuSO}_4$ (acidified with acetic acid) $+\\mathrm{K}_4\\left[\\mathrm{Fe}(\\mathrm{CN})_6\\right] \\rightarrow$ Chocolate brown precipitate. (B) $\\mathrm{FeCl}_3+\\mathrm{K}_4\\left[\\mathrm{Fe}(\\mathrm{CN})_6\\right] \\rightarrow$ Prussian blue precipitate. (C) $\\mathrm{ZnCl}_2+\\mathrm{K}_4\\left[\\mathrm{Fe}(\\mathrm{CN})_6\\right]$, neutralised with $\\mathrm{NH}_4 \\mathrm{OH} \\rightarrow$ White or bluish white precipitate. (D) $\\mathrm{MgCl}_2+\\mathrm{K}_4\\left[\\mathrm{Fe}(\\mathrm{CN})_6\\right] \\rightarrow$ Blue precipitate. (E) $\\mathrm{BaCl}_2+\\mathrm{K}_4\\left[\\mathrm{Fe}(\\mathrm{CN})_6\\right]$, neutralised with $\\mathrm{NaOH} \\rightarrow$ White precipitate. Choose the correct answer from the options given below :",
+    "questionImageUrl": null,
+    "options": [
+      "A, D and E only",
+      "A, B and C only",
+      "B, D and E only",
+      "C, D and E only"
+    ],
+    "optionImageUrls": null,
+    "correctOptionIndex": 1,
+    "correctNumericAnswer": null,
+    "explanationText": "$2 \\mathrm{CuSO}_4+\\mathrm{K}_4\\left[\\mathrm{Fe}(\\mathrm{CN})_6\\right] \\xrightarrow{\\mathrm{CH}_3 \\mathrm{COOH}}\\begin{aligned}\n&\\mathrm{Cu}_2\\left[\\mathrm{Fe}(\\mathrm{CN})_6\\right]+2 \\mathrm{~K}_2 \\mathrm{SO}_4\\\\\n&\\text { (Chocolate brown ppt.) }\n\\end{aligned}$ $4 \\mathrm{FeCl}_3+3 \\mathrm{~K}_4\\left[\\mathrm{Fe}(\\mathrm{CN})_6\\right] \\longrightarrow \\begin{aligned}\n&\\mathrm{Fe}_4\\left[\\mathrm{Fe}(\\mathrm{CN})_6\\right]_3+12 \\mathrm{KCl}\\\\\n&\\text { (Prussian Blue ppt.) }\n\\end{aligned}$ $3 \\mathrm{ZnCl}_4+2 \\mathrm{~K}_4\\left[\\mathrm{Fe}(\\mathrm{CN})_6\\right] \\xrightarrow{\\mathrm{NH}_4 \\mathrm{OH}}\\underset{\\text { (White or bluish white ppt.) }}{\\mathrm{K}_2 \\mathrm{Zn}_3\\left[\\mathrm{Fe}(\\mathrm{CN})_6\\right]_2+6 \\mathrm{KCl}}$",
+    "explanationImageUrl": null
+  },
+  {
+    "id": "m9dv121g",
+    "chapterId": "oc8",
+    "subject": "chemistry",
+    "paperTitle": "JEE Main 2025 (Online) 8th April Evening Shift",
+    "examYear": "JEE Main 2025 (Online) 8th April Evening Shift",
+    "questionText": "Match the LIST-I with LIST-II LIST-I (Reagent) LIST-II (Functional Group detected) A. Sodium bicarbonate solution I. double bond/unsaturation B. Neutral ferric chloride II. carboxylic acid C. ceric ammonium nitrate III. phenolic - OH D. alkaline KMnO 4 IV. alcoholic - OH Choose the correct answer from the options given below:",
+    "questionImageUrl": null,
+    "options": [
+      "A-II, B-III, C-I, D-IV",
+      "A-II, B-IV, C-III, D-I",
+      "A-III, B-II, C-IV, D-I",
+      "A-II, B-III, C-IV, D-I"
+    ],
+    "optionImageUrls": null,
+    "correctOptionIndex": 3,
+    "correctNumericAnswer": null,
+    "explanationText": "(1) Carboxylic acid gives efferve scence with sodium bicarbonate solution (2) Phenolic-OH gives voilet coloured complex with Neutral $\\mathrm{FeCl}_3$. (3) Alcoholic-OH gives Red colour with cerric ammonium Nitrate. (4) When alkaline $\\mathrm{KMnO}_4$ reacts with an unsaturated compound (Alkene or alkyne) the purple colour of $\\mathrm{KMnO}_4$ solution disappears, indicating positive test for unsaturation.",
+    "explanationImageUrl": null
+  },
+  {
+    "id": "m9e5j9lj",
+    "chapterId": "oc8",
+    "subject": "chemistry",
+    "paperTitle": "JEE Main 2025 (Online) 7th April Morning Shift",
+    "examYear": "JEE Main 2025 (Online) 7th April Morning Shift",
+    "questionText": "Which of the following compounds is least likely to give effervescence of $\\mathrm{CO}_2$ in presence of aq. $\\mathrm{NaHCO}_3 ?$",
+    "questionImageUrl": null,
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "optionImageUrls": [
+      "https://app-content.cdn.examgoal.net/fly/@width/image/jaoe38c1m9i6ygu9/2c5b75dd-e34a-4b45-9d38-d252802e2770/aafe2310-19cc-11f0-bbde-6f03a154ea38/file-jaoe38c1m9i6ygua.png?format=png",
+      "https://app-content.cdn.examgoal.net/fly/@width/image/jaoe38c1m9i6zcwa/502eceeb-afb5-4c1d-b704-76e8d595b9ef/c3c166a0-19cc-11f0-bbde-6f03a154ea38/file-jaoe38c1m9i6zcwb.png?format=png",
+      "https://app-content.cdn.examgoal.net/fly/@width/image/jaoe38c1m9i703l9/a85b7b25-ccf4-439b-bb13-015174157754/d8602dd0-19cc-11f0-bbde-6f03a154ea38/file-jaoe38c1m9i703la.png?format=png",
+      "https://app-content.cdn.examgoal.net/fly/@width/image/jaoe38c1m9i70z57/1fb10d35-e99a-4b1d-be43-371e7882ddc0/f0c01bb0-19cc-11f0-bbde-6f03a154ea38/file-jaoe38c1m9i70z58.png?format=png"
+    ],
+    "correctOptionIndex": 3,
+    "correctNumericAnswer": null,
+    "explanationText": "Concept - Those compounds which are more acidic than $\\mathrm{H}_2 \\mathrm{CO}_3$ can gives effervescence of $\\mathrm{CO}_2$ with aq. $\\mathrm{NaHCO}_3$. Release $\\mathrm{CO}_2 \\uparrow$ gas with aq. NaHCO3 $$\\Rightarrow[\\text { A.S. }]_{\\text {Comp. }}>[\\text { A.S. }]_{\\mathrm{H}_2 \\mathrm{CO}_3}$$ $\\rightarrow$ Option 1, 2 and 3 gives effervescence of $\\mathrm{CO}_2$ gas with $\\mathrm{NaHCO}_3$ $\\rightarrow$ Option (4) Not gives $\\mathrm{CO}_2$ gas with $\\mathrm{NaHCO}_3$.",
+    "explanationImageUrl": null
+  },
+  {
+    "id": "m9e5ja52",
+    "chapterId": "oc8",
+    "subject": "chemistry",
+    "paperTitle": "JEE Main 2025 (Online) 7th April Morning Shift",
+    "examYear": "JEE Main 2025 (Online) 7th April Morning Shift",
+    "questionText": "Given below are two statements : Statement I : Mohr's salt is composed of only three types of ions-ferrous, ammonium and sulfate. Statement II : If the molar conductance at infinite dilution for ferrous, ammonium and sulfate ions are $x_1, x_2$ and $x_3 \\mathrm{~S} \\mathrm{~cm}^2 \\mathrm{~mol}^{-1}$, respectively then the molar conductance for Mohr's salt solution at infinite dilution would be given by $x_1+x_2+2 x_3$ In the light of the given statements, choose the correct answer from the options given below :",
+    "questionImageUrl": null,
+    "options": [
+      "Both Statements I and Statement II are true",
+      "Statement I is true but Statement II are false",
+      "Both Statements I and Statement II are false",
+      "Statement I is false but Statement II is true"
+    ],
+    "optionImageUrls": null,
+    "correctOptionIndex": 1,
+    "correctNumericAnswer": null,
+    "explanationText": "Mohr's salt is chemically represented as $ \\mathrm{FeSO}_4 \\cdot\\left(\\mathrm{NH}_4\\right)_2 \\mathrm{SO}_4 \\cdot 6 \\mathrm{H}_2 \\mathrm{O} $. To understand its composition, Mohr's salt dissociates into the following ions: Fe$^ {2+} $ (ferrous ion) 2 NH$_4^+ $ (ammonium ions) 2 SO$_4^{2-} $ (sulfate ions) Thus, Mohr's salt contains ferrous, ammonium, and sulfate ions, but also has water molecules that hydrate these ions. Using Kohlrausch's Law of independent ionic mobility, the molar conductance at infinite dilution for an electrolyte is the sum of the ionic conductances of its constituent ions: $ \\lambda_{\\mathrm{m}}^{\\infty}(\\text{Mohr's salt}) = \\mathrm{x}_1 + 2\\mathrm{x}_2 + 2\\mathrm{x}_3 $ Here: $ x_1 $ represents the molar conductance of the ferrous ion (Fe$^ {2+} $), $ x_2 $ represents the molar conductance of the ammonium ion (NH$_4^+$), $ x_3 $ represents the molar conductance of the sulfate ion (SO$_4^{2-}$). Therefore, statement II should include the correct expression $ x_1 + 2x_2 + 2x_3 $ to accurately describe the molar conductance for Mohr's salt.",
+    "explanationImageUrl": null
+  },
+  {
+    "id": "m9e5jahk",
+    "chapterId": "oc8",
+    "subject": "chemistry",
+    "paperTitle": "JEE Main 2025 (Online) 7th April Morning Shift",
+    "examYear": "JEE Main 2025 (Online) 7th April Morning Shift",
+    "questionText": "When a salt is treated with sodium hydroxide solution it gives gas X . On passing gas X through reagent Y a brown coloured precipitate is formed. X and Y respectively, are",
+    "questionImageUrl": null,
+    "options": [
+      "$\\mathrm{X}=\\mathrm{NH}_3$ and $\\mathrm{Y}=\\mathrm{HgO}$",
+      "$\\mathrm{X}=\\mathrm{NH}_4 \\mathrm{Cl}$ and $\\mathrm{Y}=\\mathrm{KOH}$",
+      "$\\mathrm{X}=\\mathrm{NH}_3$ and $\\mathrm{Y}=\\mathrm{K}_2 \\mathrm{HgI}_4+\\mathrm{KOH}$",
+      "$\\mathrm{X}=\\mathrm{HCl}$ and $\\mathrm{Y}=\\mathrm{NH}_4 \\mathrm{Cl}$"
+    ],
+    "optionImageUrls": null,
+    "correctOptionIndex": 2,
+    "correctNumericAnswer": null,
+    "explanationText": "$\\mathrm{NH}_3$ is identify by $\\mathrm{K}_2\\left[\\mathrm{HgI}_4\\right]+\\mathrm{KOH}$",
+    "explanationImageUrl": "https://app-content.cdn.examgoal.net/fly/@width/image/jaoe38c1m9p2rgjr/dd78dab8-dcdf-41dd-97a5-48dfb281f877/c0222080-1d95-11f0-862a-09b5d9ec6f0c/file-jaoe38c1m9p2rgjs.png?format=png"
+  },
+  {
+    "id": "m9e5j4z6",
+    "chapterId": "oc8",
+    "subject": "chemistry",
+    "paperTitle": "JEE Main 2025 (Online) 2nd April Evening Shift",
+    "examYear": "JEE Main 2025 (Online) 2nd April Evening Shift",
+    "questionText": "Formation of $\\mathrm{Na}_4\\left[\\mathrm{Fe}(\\mathrm{CN})_5 \\mathrm{NOS}\\right]$, a purple coloured complex formed by addition of sodium nitroprusside in sodium carbonate extract of salt indicates the presence of :",
+    "questionImageUrl": null,
+    "options": [
+      "Sulphide ion",
+      "Sulphite ion",
+      "Sulphate ion",
+      "Sodium ion"
+    ],
+    "optionImageUrls": null,
+    "correctOptionIndex": 0,
+    "correctNumericAnswer": null,
+    "explanationText": "$\\underset{\\substack{\\text { Sodium } \\\\ \\text { sulphide }}}{\\mathrm{Na}_2 \\mathrm{S}}+\\underset{\\substack{\\text { Sodium nitro } \\\\ \\text { Prusside }}}{\\mathrm{Na}_2\\left[\\mathrm{Fe}(\\mathrm{CN})_5 \\mathrm{NO}\\right]}\\rightarrow \\underset{\\substack{\\text { Violet Colour } \\\\ }}{\\mathrm{Na}_4\\left[\\mathrm{Fe}(\\mathrm{CN})_5 \\mathrm{NOS}\\right]}$",
+    "explanationImageUrl": null
+  },
+  {
+    "id": "m9gxge3s",
+    "chapterId": "oc8",
+    "subject": "chemistry",
+    "paperTitle": "JEE Main 2025 (Online) 3rd April Evening Shift",
+    "examYear": "JEE Main 2025 (Online) 3rd April Evening Shift",
+    "questionText": "Compounds that should not be used as primary standards in titrimetric analysis are : A. $\\mathrm{Na}_2 \\mathrm{Cr}_2 \\mathrm{O}_7$ B. Oxalic acid C. NaOH D. $\\mathrm{FeSO}_4 \\cdot 6 \\mathrm{H}_2 \\mathrm{O}$ E. Sodium tetraborate Choose the most appropriate answer from the options given below:",
+    "questionImageUrl": null,
+    "options": [
+      "C, D and E Only",
+      "B and D Only",
+      "D and E Only",
+      "A, C and D Only"
+    ],
+    "optionImageUrls": null,
+    "correctOptionIndex": 3,
+    "correctNumericAnswer": null,
+    "explanationText": "The primary standard is a highly pure stable compound with a known exact composition that can be accurately weighed and dissolved to creat a solution of known concentration. $\\mathrm{NaOH}$ is hygroscopic and can't be used. $\\mathrm{FeSO}_4 \\cdot 6 \\mathrm{H}_2 \\mathrm{O}$ is unstable and can be easily oxidised. $\\mathrm{Na}_2 \\mathrm{Cr}_2 \\mathrm{O}_7$ is hygroscopic and can't be used.",
+    "explanationImageUrl": null
+  }
+]
